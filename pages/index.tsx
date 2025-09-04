@@ -3,8 +3,8 @@ import Link from "next/link";
 import { useQuery } from "@apollo/client";
 import { initializeApollo } from "../apollo/client";
 import { css } from "../styled-system/css";
-import Header from "../components/header/header";
-import { DropDown } from "../components/dropdown/Dropdown";
+import Header from "../components/header/Header";
+import { Form } from "../components/form/Form";
 
 const bodyStyle = css({
   backgroundColor: "#f0f2f5",
@@ -37,7 +37,7 @@ const Index = () => {
           You're signed in as {viewer.name} and you're {viewer.status} goto{" "}
           <Link href="/about">static</Link> page.
         </div>
-        <DropDown />
+        <Form />
       </main>
     </div>
   );
