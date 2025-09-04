@@ -9,5 +9,6 @@ export const typeDefs = gql`
 
   type Query {
     viewer: User
+    list(id: ID): [User]
   }
 `;
